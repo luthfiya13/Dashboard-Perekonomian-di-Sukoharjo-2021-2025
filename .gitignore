@@ -1,0 +1,7 @@
+.venv/
+.venv-1/
+.uv-cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
