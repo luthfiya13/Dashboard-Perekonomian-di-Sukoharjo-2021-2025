@@ -1,4 +1,6 @@
 """Router dan halaman dashboard PDRB Kabupaten Sukoharjo."""
+from pathlib import Path
+
 import pandas as pd
 import streamlit as st
 from pdrb import charts
@@ -32,7 +34,8 @@ if "page" not in st.session_state: st.session_state.page = "Dashboard"
 with st.sidebar:
     # `alt` is not available in all Streamlit Cloud versions; keep the logo
     # call compatible with the pinned deployment version.
-    st.image("assets/logo-bps.png", width=112)
+    logo_path = Path(__file__).resolve().parent / "assets" / "logo-bps.png"
+    st.image(str(logo_path), width=112)
     st.markdown("<div style='text-align:center;font-weight:700;padding:.5rem 0 1rem'>Badan Pusat Statistik<br>Kabupaten Sukoharjo</div>", unsafe_allow_html=True)
     for label, material in (("Dashboard", "home"), ("Profil Sektor", "pie_chart"), ("Data", "table_chart")):
         if st.button(f":material/{material}:  {label}", key=f"nav_{label}", type="primary" if st.session_state.page == label else "secondary", width="stretch"):
