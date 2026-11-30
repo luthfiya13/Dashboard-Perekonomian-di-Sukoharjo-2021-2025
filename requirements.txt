@@ -1,5 +1,5 @@
 streamlit==1.57.0
 pandas==2.2.3
-# Plotly is required by pdrb/charts.py for every dashboard visualization.
+# Plotly is imported at app startup by pdrb/charts.py.
 plotly==6.1.1
 openpyxl==3.1.5
