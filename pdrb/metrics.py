@@ -30,11 +30,21 @@ def median_growth(sector, years):
 
 
 def contribution(sector, year):
+    """Hitung andil pertumbuhan riil tiap sektor dalam poin persentase.
+
+    Sesuai konsep BPS, pembagi adalah total PDRB ADHK tahun sebelumnya,
+    sedangkan pembilang adalah perubahan PDRB ADHK sektor tersebut.
+    Dengan begitu, jumlah andil sektor konsisten dengan pertumbuhan riil
+    total (selisih kecil hanya berasal dari pembulatan tampilan).
+    """
     cur = sector[sector["Tahun"] == year].copy()
-    prev = sector[sector["Tahun"] == year - 1][["Kode", "Distribusi_Persen"]].rename(columns={"Distribusi_Persen": "Distribusi_prev"})
-    out = cur.merge(prev, on="Kode", how="left")
-    out["Andil_pp"] = out["Distribusi_prev"] * out["Laju_Pertumbuhan_Persen"] / 100
-    return out
+    prev = sector[sector["Tahun"] == year - 1][["Kode", "PDRB_ADHK_Miliar"]].rename(
+        columns={"PDRB_ADHK_Miliar": "PDRB_ADHK_prev"}
+    )
+    denominator = prev["PDRB_ADHK_prev"].sum()
+    out = cur.merge(prev, on="Kode", how="left", validate="one_to_one")
+    out["Andil_pp"] = (out["PDRB_ADHK_Miliar"] - out["PDRB_ADHK_prev"]) / denominator * 100
+    return out.drop(columns="PDRB_ADHK_prev")
 
 
 def sector_groups(sector):

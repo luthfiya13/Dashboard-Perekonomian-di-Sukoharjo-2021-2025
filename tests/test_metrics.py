@@ -18,7 +18,11 @@ def test_shapes_and_short_periods():
 def test_contribution_total_and_other():
     d = load_data(); all_contrib = contribution(d["sector"], 2025)
     top, total_andil = contribution_top_with_other(d["sector"], 2025, 6)
-    assert math.isclose(all_contrib["Andil_pp"].sum(), 5.33, abs_tol=.01)
-    assert math.isclose(top.iloc[-1]["Andil_pp"], 1.07, abs_tol=.02)
+    assert math.isclose(all_contrib["Andil_pp"].sum(), 5.48, abs_tol=.01)
+    assert math.isclose(all_contrib.loc[all_contrib.Kode == "C", "Andil_pp"].iloc[0], 1.56, abs_tol=.01)
+    assert math.isclose(all_contrib.loc[all_contrib.Kode == "G", "Andil_pp"].iloc[0], 1.00, abs_tol=.01)
+    excluded = ["C", "G", "J", "I", "F", "H"]
+    assert math.isclose(all_contrib.loc[~all_contrib.Kode.isin(excluded), "Andil_pp"].sum(), 1.02, abs_tol=.01)
+    assert math.isclose(top.iloc[-1]["Andil_pp"], 1.02, abs_tol=.02)
     assert math.isclose(top["Andil_pp"].sum(), total_andil, abs_tol=.001)
     assert top.iloc[-1]["Label"] == "Lainnya"
