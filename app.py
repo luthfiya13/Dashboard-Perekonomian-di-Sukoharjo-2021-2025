@@ -43,7 +43,7 @@ with st.sidebar:
     st.caption("Data Berkualitas untuk Indonesia Maju")
 
 left, right = st.columns([3.2, 1.5], vertical_alignment="center")
-with left: st.markdown("<p class='page-title'>Analisis dan Visualisasi PDRB<br>Kabupaten Sukoharjo Menurut Lapangan Usaha</p>", unsafe_allow_html=True)
+with left: st.markdown("<p class='page-title'>Dashboard Analisis PDRB<br>Kabupaten Sukoharjo Menurut Lapangan Usaha</p>", unsafe_allow_html=True)
 with right: start, end = st.select_slider("Periode", options=years, value=(years[0], years[-1]), key="period")
 sel_sector = sector[sector.Tahun.between(start, end)]
 sel_total = total[total.Tahun.between(start, end)]
