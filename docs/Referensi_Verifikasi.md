@@ -1,0 +1,35 @@
+# Referensi & Verifikasi Sitasi (`Laporan_KP_Revisi.docx`)
+
+Seluruh sumber baru atau pengganti telah diverifikasi melalui pencarian web/DOI. Pengecualian tahun terbit 2021–2026 hanya berlaku untuk sumber induk metodologi (`Peffers et al., 2007`; `DeLone & McLean, 1992`, `2003`), peraturan perundangan RI, serta publikasi/dokumentasi resmi BPS.
+
+| No | Sitasi di Teks | Tahun | Judul / Topik Singkat | DOI / URL | Status Verifikasi | Dipakai di Bagian |
+|---|---|---|---|---|---|---|
+| 1 | Almasi et al. (2023) | 2023 | Usability evaluation of dashboards: A systematic literature review of tools (*BioMed Research International*) | https://doi.org/10.1155/2023/9990933 | Terverifikasi | Bab II (2.6), Bab IV (4.4) |
+| 2 | Badan Pusat Statistik (2026) | 2026 | Produk Domestik Regional Bruto Kabupaten/Kota di Indonesia 2021–2025 (Katalog 9302025; Publikasi 07100.26002) | https://www.bps.go.id/ | Terverifikasi | Bab II (2.1, 2.2), Bab IV (4.1) |
+| 3 | BPS Kabupaten Sukoharjo (2021) | 2021 | Kabupaten Sukoharjo dalam Angka 2021 | https://sukoharjokab.bps.go.id/id/publication/2021/02/26/168579a130b39528b943a8fc/kabupaten-sukoharjo-dalam-angka-2021.html | Terverifikasi (tautan sumber asli) | Bab III (3.2) |
+| 4 | ———. (2022) | 2022 | Kabupaten Sukoharjo dalam Angka 2022 | https://sukoharjokab.bps.go.id/id/publication/2022/02/25/f8677e7a8de674621d721eaa/kabupaten-sukoharjo-dalam-angka-2022.html | Terverifikasi (tautan sumber asli) | Bab III (3.2) |
+| 5 | ———. (2023) | 2023 | Kabupaten Sukoharjo dalam Angka 2023 | https://sukoharjokab.bps.go.id/id/publication/2023/02/28/d281e92af1f8f5786dd7407d/kabupaten-sukoharjo-dalam-angka-2023.html | Terverifikasi (tautan sumber asli) | Bab III (3.2) |
+| 6 | ———. (2024) | 2024 | Kabupaten Sukoharjo dalam Angka 2024 | https://sukoharjokab.bps.go.id/id/publication/2024/02/28/6747c6cc9fb2192176eb55ca/kabupaten-sukoharjo-dalam-angka-2024.html | Terverifikasi (tautan sumber asli) | Bab III (3.2) |
+| 7 | ———. (2025) | 2025 | Kabupaten Sukoharjo dalam Angka 2025 | https://sukoharjokab.bps.go.id/id/publication/2025/02/28/62475876f91dbbd011494158/kabupaten-sukoharjo-dalam-angka-2025.html | Terverifikasi (tautan sumber asli) | Bab III (3.2) |
+| 8 | ———. (2026) | 2026 | Kabupaten Sukoharjo dalam Angka 2026 | https://sukoharjokab.bps.go.id/id/publication/2026/02/27/0a2c3647a19045efe0a72367/kabupaten-sukoharjo-dalam-angka-2026.html | Terverifikasi (tautan sumber asli) | Bab II (2.1), Bab III (3.2) |
+| 9 | DeLone & McLean (1992) | 1992 | Information systems success: The quest for the dependent variable (*Information Systems Research*, 3(1), 60–95) | https://doi.org/10.1287/isre.3.1.60 | Terverifikasi (Sumber Induk) | Bab II (2.6) |
+| 10 | ———. (2003) | 2003 | The DeLone and McLean model of information systems success: A ten-year update (*JMIS*, 19(4), 9–30) | https://doi.org/10.1080/07421222.2003.11045748 | Terverifikasi (Sumber Induk) | Bab II (2.6), Bab III (3.3) |
+| 11 | Indonesia (1997) | 1997 | Undang-Undang Nomor 16 Tahun 1997 tentang Statistik | https://peraturan.go.id/files/uu16-1997.pdf | Peraturan Perundangan | Bab III (3.1) |
+| 12 | ———. (2007) | 2007 | Peraturan Presiden Nomor 86 Tahun 2007 tentang Badan Pusat Statistik | https://ppid.bps.go.id/upload/doc/Peraturan_Republik_Indonesia_No_86_Tahun_2007_tentang_Badan_Pusat_Statistik_1724296514.pdf | Peraturan Perundangan | Bab III (3.1) |
+| 13 | ———. (2025) | 2025 | Peraturan Presiden Nomor 1 Tahun 2025 tentang Perubahan atas Perpres Nomor 86 Tahun 2007 | https://ppid.bps.go.id/upload/doc/Perpres_Nomor_1_Tahun_2025_1754380396.pdf | Peraturan Perundangan | Bab III (3.1) |
+| 14 | Islam et al. (2024) | 2024 | Strategies for evaluating visual analytics systems: A systematic review and new perspectives (*Information Visualization*, 23(1), 84–101) | https://doi.org/10.1177/14738716231212568 | Terverifikasi | Bab II (2.2, 2.3), Bab IV (4.3) |
+| 15 | Jusoh et al. (2024) | 2024 | Enhancing lifelong learning: A data-driven dashboard approach for strategic decision-making (*IJIM*, 18(2), 118–131) | https://doi.org/10.15282/ijim.18.2.2024.10836 | Terverifikasi | Bab I (1.1), Bab II (2.3), Bab IV (4.1) |
+| 16 | Karudin et al. (2025) | 2025 | Development of practical data-based visualization models using the Streamlit framework (*TEM Journal*, 14(1), 913–924) | https://doi.org/10.18421/TEM141-80 | Terverifikasi (penulis lengkap) | Bab I (1.1), Bab II (2.3, 2.4), Bab IV (4.2) |
+| 17 | Katadata (2026) | 2026 | Apa itu Sensus Ekonomi 2026 dan fungsinya? | https://katadata.co.id/lifestyle/varia/6a4508c2e6674/apa-itu-sensus-ekonomi-2026-dan-fungsinya-ini-penjelasannya | Tautan sumber asli | Bab III (3.1) |
+| 18 | Kobi (2024) | 2024 | Developing dashboard analytics and visualization tools for effective performance management (*IJISRT*, 9(5), 1697–1709) | https://doi.org/10.38124/ijisrt/IJISRT24MAY1147 | Terverifikasi | Bab I (1.1), Bab II (2.2) |
+| 19 | Oktaviarini et al. (2024) | 2024 | Transformasi data statistik menjadi visual interaktif menggunakan Streamlit: Studi kasus BPS Kota Mojokerto (*Jurnal Kridatama Sains dan Teknologi*, 6(2), 804–822) | https://doi.org/10.53863/kst.v6i02.1426 | Terverifikasi | Bab I (1.1), Bab IV (4.4) |
+| 20 | pandas development team (2024) | 2024 | pandas documentation (Version 2.2.3) | https://pandas.pydata.org/docs/ | Dokumentasi Resmi | Bab II (2.4) |
+| 21 | Patel (2023) | 2023 | Comparative analysis of data visualization tools: Tableau, Power BI & Looker (*ESISCS*, 1(01), 55–59) | https://doi.org/10.58812/esiscs.v1i01.432 | Terverifikasi | Bab I (1.1), Bab II (2.3) |
+| 22 | Peffers et al. (2007) | 2007 | A design science research methodology for information systems research (*JMIS*, 24(3), 45–77) | https://doi.org/10.2753/MIS0742-1222240302 | Terverifikasi (Sumber Induk) | Bab II (2.5), Bab III (3.3) |
+| 23 | Phan et al. (2023) | 2023 | An interactive web-based dashboard to examine trending topics: Application to financial journals (*JIKM*, 22(5), 2350040) | https://doi.org/10.1142/S0219649223500405 | Terverifikasi | Bab I (1.1), Bab II (2.3) |
+| 24 | Plotly (n.d.) | n.d. | Plotly open source graphing library for Python | https://plotly.com/python/ | Dokumentasi Resmi | Bab II (2.4) |
+| 25 | pytest development team (2024) | 2024 | pytest documentation (Version 8.3) | https://docs.pytest.org/ | Dokumentasi Resmi | Bab II (2.6) |
+| 26 | Python Software Foundation (2024) | 2024 | Python 3.12 documentation | https://docs.python.org/3/ | Dokumentasi Resmi | Bab II (2.4) |
+| 27 | Rieg (2025) | 2025 | Exploring the determinants and performance effects of digital dashboard use by management accountants (*Journal of Management Control*, 37(1)) | https://doi.org/10.1007/s00187-025-00400-0 | Terverifikasi | Bab II (2.6) |
+| 28 | Shemy (2022) | 2022 | Digital infographics design (static vs dynamic): Its effects on developing thinking and cognitive load reduction (*IJLTER*, 21(5), 104–125) | https://doi.org/10.26803/ijlter.21.5.6 | Terverifikasi | Bab I (1.1), Bab II (2.3) |
+| 29 | Streamlit (n.d.) | n.d. | Streamlit documentation | https://docs.streamlit.io/ | Dokumentasi Resmi | Bab I (1.1), Bab II (2.4, 2.6) |

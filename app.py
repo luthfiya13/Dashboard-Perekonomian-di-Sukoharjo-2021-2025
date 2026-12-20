@@ -83,7 +83,7 @@ if st.session_state.page == "Dashboard":
         with st.container(border=True):
             header(f"Andil Sektor terhadap Pertumbuhan ({end}) (p.p.)", "growth")
             if end > min(years):
-                c, total_andil = contribution_top_with_other(sector, end); st.plotly_chart(charts.horizontal(c.rename(columns={"Andil_pp": "Andil"}), "Andil", suffix=" p.p."), width="stretch", config={"displayModeBar": False}); st.caption(f"Jumlah andil ≈ {fmt(total_andil)} p.p.; mendekati pertumbuhan riil {pct(last.Laju_Pertumbuhan_Persen)} (selisih karena harga konstan tidak persis aditif).")
+                c, total_andil = contribution_top_with_other(sector, end); st.plotly_chart(charts.horizontal(c.rename(columns={"Andil_pp": "Andil"}), "Andil", suffix=" p.p."), width="stretch", config={"displayModeBar": False}); st.caption(f"Jumlah andil = {fmt(total_andil)} p.p., konsisten dengan pertumbuhan riil {pct(last.Laju_Pertumbuhan_Persen)} berdasarkan PDRB ADHK 2010.")
             else: st.info("Andil membutuhkan tahun sebelumnya.")
     a, b = st.columns(2)
     with a:
@@ -92,8 +92,6 @@ if st.session_state.page == "Dashboard":
     with b:
         with st.container(border=True):
             header("Kuadran Share × Pertumbuhan", "trend"); med = median_growth(sel_sector, list(range(start, end + 1))).rename("Median"); q = last_sector.merge(med, left_on="Nama", right_index=True, how="left"); q["Label"] = q["Label"]; st.plotly_chart(charts.quadrant(q, include_transport_note=2022 in range(start, end + 1)), width="stretch", config={"displayModeBar": False})
-    with st.container(border=True):
-        header("Komposisi PDRB per Tahun (%) (Top 4 + Lainnya)", "table"); st.plotly_chart(charts.structure(sector, list(range(start, end + 1))), width="stretch", config={"displayModeBar": False})
     with st.container(border=True):
         header("Kesimpulan Utama", "trend"); st.markdown(f"<div class='insight'>{main_conclusion(sector, total, start, end)}</div>", unsafe_allow_html=True)
     st.caption("Status data: 2021–2023 tetap; 2024 sementara (*); 2025 sangat sementara (**). Sumber: BPS Kabupaten Sukoharjo.")
